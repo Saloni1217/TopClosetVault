@@ -1,0 +1,101 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TopClosetVault | Luxury Fashion Marketplace</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="/" class="logo">TopCloset<span>Vault.</span></a>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#about">About</a>
+            <a href="#categories">Categories</a>
+            <a href="/admin/">Admin</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">THE LUXURY FASHION MARKETPLACE</p>
+
+                <h1>Discover Luxury.<br>
+                    <span>Own Your Style.</span>
+                </h1>
+
+                <p class="description">
+                    Explore pre-loved luxury fashion, discover timeless
+                    pieces and give exceptional items a new home.
+                </p>
+
+                <a href="#categories" class="hero-button">
+                    Explore Collection
+                </a>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <p class="eyebrow">WELCOME TO TOPCLOSETVAULT</p>
+            <h2>Luxury deserves a second story.</h2>
+            <p>
+                TopClosetVault is a luxury fashion marketplace concept
+                designed to connect buyers and sellers of premium fashion.
+                Our platform focuses on curated collections, authenticity,
+                valuation and a convenient shopping experience.
+            </p>
+        </section>
+
+        <section class="categories" id="categories">
+            <p class="eyebrow">EXPLORE THE PLATFORM</p>
+            <h2>What You Can Discover</h2>
+
+            <div class="category-grid">
+                <div class="category-card">
+                    <h3>Luxury Catalog</h3>
+                    <p>Explore premium fashion listings.</p>
+                </div>
+
+                <div class="category-card">
+                    <h3>Consignments</h3>
+                    <p>Submit items for consignment.</p>
+                </div>
+
+                <div class="category-card">
+                    <h3>Authenticity</h3>
+                    <p>Support item authenticity verification.</p>
+                </div>
+
+                <div class="category-card">
+                    <h3>Valuation</h3>
+                    <p>Discover estimated item values.</p>
+                </div>
+
+                <div class="category-card">
+                    <h3>Shopping Cart</h3>
+                    <p>Organize selected products.</p>
+                </div>
+
+                <div class="category-card">
+                    <h3>Shipping</h3>
+                    <p>Manage delivery information.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h3>TopClosetVault</h3>
+        <p>Discover Luxury. Own Your Style.</p>
+        <p>© 2026 TopClosetVault. All rights reserved.</p>
+    </footer>
+
+    <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>
